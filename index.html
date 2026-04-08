@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shoolini</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+/* Navigation */
+
+nav{
+background:#e5e7e9;
+padding:15px 50px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+color:white;
+position:sticky;
+top:0;
+}
+
+nav h2{
+color:#fff;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+color:rgb(7, 11, 243);
+text-decoration:none;
+font-size:16px;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:rgb(250, 5, 5);
+}
+
+/* Hero Section */
+
+.hero{
+height:90vh;
+background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+url('https://images.unsplash.com/photo-1551434678-e076c223a692');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.hero h1{
+font-size:50px;
+}
+
+.hero p{
+margin-top:10px;
+font-size:18px;
+}
+
+.hero button{
+margin-top:20px;
+padding:12px 30px;
+border:none;
+background:orange;
+color:white;
+font-size:16px;
+cursor:pointer;
+border-radius:5px;
+}
+
+/* Services */
+
+.services{
+padding:60px 80px;
+background:#f4f4f4;
+text-align:center;
+}
+
+.services h2{
+margin-bottom:40px;
+font-size:32px;
+}
+
+.service-box{
+display:flex;
+gap:25px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+padding:25px;
+width:260px;
+border-radius:8px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:60px;
+margin-bottom:15px;
+}
+
+/* About */
+
+.about{
+padding:60px 80px;
+display:flex;
+gap:40px;
+align-items:center;
+}
+
+.about img{
+width:45%;
+border-radius:10px;
+}
+
+.about-text{
+width:50%;
+}
+
+/* Contact */
+
+.contact{
+background:#0b3d91;
+color:white;
+padding:60px;
+text-align:center;
+}
+
+.contact input,
+.contact textarea{
+width:80%;
+padding:10px;
+margin:10px 0;
+border:none;
+border-radius:5px;
+}
+
+.contact button{
+padding:10px 25px;
+background:orange;
+border:none;
+color:white;
+font-size:16px;
+cursor:pointer;
+border-radius:5px;
+}
+
+/* Footer */
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+nav ul{
+display:none;
+flex-direction:column;
+background:#0b3d91;
+position:absolute;
+top:60px;
+right:0;
+width:200px;
+}
+
+nav ul.show{
+display:flex;
+}
+
+.menu-btn{
+display:block;
+cursor:pointer;
+}
+
+.about{
+flex-direction:column;
+}
+
+.about img{
+width:100%;
+}
+
+.about-text{
+width:100%;
+}
+
+}
+
+.menu-btn{
+display:none;
+font-size:22px;
+}
+
+body{
+margin:0;
+font-family:Arial;
+background:#f4f4f4;
+}
+
+.services-section{
+padding:60px;
+text-align:center;
+background-image: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url("sp.jpg");
+color:white;
+}
+.services-section h1{
+font-size:38px;
+margin-bottom:40px;
+}
+
+.slider{
+overflow:hidden;
+position:relative;
+width:90%;
+margin:auto;
+}
+
+.slide-track{
+display:flex;
+gap:25px;
+width:max-content;
+animation:scroll 25s linear infinite;
+}
+
+.card-image{
+width:100%;
+height:200px;
+overflow:hidden;
+}
+
+.card{
+width:300px;
+background:#fff;
+color:#333;
+padding:20px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+/* Transparent card */
+
+.card{
+width:250px;
+padding:25px;
+border-radius:10px;
+background:rgba(255,255,255,0.2);
+color:white;
+border:1px solid rgba(255,255,255,0.4);
+cursor:pointer;
+transition:0.3s;
+}
+
+
+
+.card h3{
+color:#ce6502;
+margin-bottom:10px;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+/* AUTO SCROLL ANIMATION */
+@keyframes scroll{
+0%{
+transform:translateX(0);
+}
+100%{
+transform:translateX(-50%);
+}
+}
+
+/* PAUSE ON HOVER */
+.slider:hover .slide-track{
+animation-play-state:paused;
+}
+
+/*logo*/
+
+.logo img{
+height:65px;
+width:auto;
+}
+body{
+margin:0;
+font-family:Arial;
+}
+
+/* About Section */
+
+.about{
+
+background:linear-gradient(135deg,#f3f4f5,#eb99cb,#6178fc);
+
+padding:80px 10%;
+color:white;
+
+}
+
+/* Layout */
+
+.about-container{
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:40px;
+}
+
+/* Image */
+
+.about-image img{
+width:600px;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* Text */
+
+.about-text{
+max-width:500px;
+}
+
+.about-text h1{
+font-size:40px;
+margin-bottom:20px;
+}
+
+.about-text p{
+line-height:1.7;
+margin-bottom:15px;
+}
+
+/* Button */
+
+.about-text button{
+padding:12px 25px;
+border:none;
+background:orange;
+color:white;
+font-size:16px;
+border-radius:6px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.about-text button:hover{
+background:#ff6a00;
+}
+
+body{
+margin:0;
+font-family:Arial;
+background:#f7f7f7;
+}
+
+/* Section */
+
+.about-section{
+padding:80px 10%;
+background:white;
+}
+
+/* Layout */
+
+.about-container{
+display:flex;
+align-items:center;
+gap:50px;
+}
+
+/* Image */
+
+.about-image img{
+width:800px;
+border-radius:25px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Content */
+
+.about-content{
+max-width:600px;
+}
+
+.about-tag{
+color:#ff4d6d;
+letter-spacing:2px;
+font-size:12px;
+margin-bottom:10px;
+}
+
+.about-content h2{
+font-size:36px;
+margin-bottom:20px;
+}
+
+.about-content h2 span{
+color:#ff4d6d;
+}
+
+/* Paragraph */
+
+.about-content p{
+color:#555;
+line-height:1.7;
+margin-bottom:20px;
+}
+
+/* List */
+
+.about-list{
+list-style:none;
+padding:0;
+}
+
+.about-list li{
+margin-bottom:12px;
+color:#444;
+}
+
+@media(max-width:768px){
+
+.about-container{
+flex-direction:column;
+text-align:center;
+}
+
+.about-image img{
+width:100%;
+}
+
+}
+
+body{
+margin:0;
+font-family:Arial;
+}
+
+/* Section */
+
+.contact{
+padding:80px 10%;
+background:linear-gradient(135deg,#faaee7,#5298af,#2c5364);
+color:white;
+text-align:center;
+}
+
+/* Title */
+
+.title{
+font-size:40px;
+margin-bottom:50px;
+}
+
+/* Layout */
+
+.contact-container{
+display:flex;
+justify-content:center;
+gap:50px;
+flex-wrap:wrap;
+}
+
+/* Info Boxes */
+
+.contact-info{
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+.info-box{
+background:rgba(255,255,255,0.1);
+padding:20px;
+border-radius:10px;
+width:250px;
+backdrop-filter:blur(5px);
+}
+
+/* Form */
+
+.contact-form{
+background:white;
+padding:30px;
+border-radius:10px;
+width:350px;
+color:black;
+}
+
+/* Inputs */
+
+.contact-form input,
+.contact-form textarea{
+width:100%;
+padding:15px;
+margin-bottom:15px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+/* Button */
+
+.contact-form button{
+background:#ff7a18;
+color:white;
+border:none;
+padding:12px;
+width:100%;
+font-size:16px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.contact-form button:hover{
+background:#ff5200;
+}
+
+@media(max-width:800px){
+
+.contact-container{
+flex-direction:column;
+align-items:center;
+}
+
+}
+
+
+
+
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+
+<nav>
+
+<div class="logo">
+    <img src="LOGO.png">
+
+</div>
+
+<div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+<ul id="menu">
+<li><a href="#">Home</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- Hero -->
+
+<section class="hero">
+
+<div>
+<h3>Welcome to </h3><br>
+<h1>SHOOLINI INFOTECH</h1><br>
+<h2>AND SERVICES PRIVATE LIMITED</h2>
+<p>We provide professional outsourcing services for global clients</p>
+<button>Get Started</button>
+</div>
+
+</section>
+<section class="services" id="services"></section>
+<section class="services-section">
+<h1>Our Services</h1>
+
+<div class="slider">
+<div class="slide-track">
+
+<!-- CARD 1 -->
+<div class="card">
+<img src="da1.png">
+<h3>Data Analysis</h3>
+<p>Data analysis is the process of inspecting, cleaning, transforming, and modeling data to discover useful information, draw conclusions, and support decision-making. It involves a variety of techniques and methods to extract insights from data, uncover patterns, and make informed decisions.</p>
+</div>
+
+<!-- CARD 2 -->
+<div class="card">
+<img src="de.png">
+<h3>Data Extraction</h3>
+<p>Data extraction refers to the process of retrieving data from various sources for further analysis, storage, or transformation. This is a fundamental step in data management and is often necessary to gather information from diverse platforms and systems.</p>
+</div>
+
+<!-- CARD 3 -->
+<div class="card">
+<img src="dv.png">
+<h3>Data Validation</h3>
+<p>Data validation is the process of ensuring that data is accurate, consistent, and conforms to predefined standards or rules. It is a critical step in the data management and quality assurance process. Data validation helps identify errors, inconsistencies, and inaccuracies in data, ensuring that it is reliable and suitable for its intended purpose.</p>
+</div>
+
+<!-- CARD 4 -->
+<div class="card">
+<img src="datamap.png">
+<h3>Data Mapping</h3>
+<p>Data mapping is a process that involves creating a connection between two distinct data models, schemas, or formats, enabling the transfer or transformation of data from one system to another. It is a crucial step in data integration, migration, and transformation projects.</p>
+</div>
+
+<!-- CARD 5 -->
+<div class="card">
+<img src="pppt.png">
+<h3>PDF & JPEG to Excel</h3>
+<p>PDF and JPEG to Excel converters are tools or software applications designed to convert data from PDF files or JPEG images into Microsoft Excel spreadsheet format..</p>
+</div>
+
+<!-- CARD 6 -->
+<div class="card">
+<img src="ai.png">
+<h3>Adobe Illustrator</h3>
+<p>Adobe Illustrator is the industry-standard vector graphics software used by designers to create scalable logos, icons, illustrations, and typography. Unlike pixel-based tools, it uses mathematical paths, allowing designs to be resized without losing quality. It is essential for print, web, and app design.</p>
+</div>
+
+<!-- CARD 7 -->
+<div class="card">
+<img src="au.png">
+<h3>Audio Transcription</h3>
+<p>Audio transcription is the process of converting spoken words from audio or video recordings into written, digital text. It serves to create accurate records of meetings, interviews, lectures, and legal proceedings, making spoken information easier to search, store, and share.</p>
+</div>
+
+<!-- DUPLICATE FOR INFINITE SCROLL -->
+<div class="card">
+<img src="da1.png">
+<h3>Data Analysis</h3>
+<p>Data analysis is the process of inspecting, cleaning, transforming, and modeling data to discover useful information, draw conclusions, and support decision-making. It involves a variety of techniques and methods to extract insights from data, uncover patterns, and make informed decisions.</p>
+</div>
+
+<div class="card">
+<img src="de.png">
+<h3>Data Extraction</h3>
+<p>Data extraction refers to the process of retrieving data from various sources for further analysis, storage, or transformation. This is a fundamental step in data management and is often necessary to gather information from diverse platforms and systems.</p>
+</div>
+
+</div>
+</div>
+<br>
+</section>
+
+<!-- About -->
+<section class="about-section">
+
+<div class="about-container">
+
+<!-- Left Image -->
+
+<div class="about-image">
+<img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d" alt="About Image">
+</div>
+
+<!-- Right Content -->
+
+<div class="about-content">
+
+<h5 class="about-tag">ABOUT</h5>
+
+<h2>Learn More <span>About Us</span></h2>
+
+<p>
+where innovation meets functionality. We are a cutting-edge software company committed to delivering top-notch solutions that empower businesses and individuals to thrive in the digital age.
+</p>
+
+<ul class="about-list">
+
+<li><b>Our Mission:</b> At Shoolini Infotech, our mission is to revolutionize the way businesses operate and individuals engage with technology. We strive to create software that not only meets but
+     exceeds the evolving needs of our clients, fostering growth, efficiency, and success..</li>
+
+<li><b>Who We Are:</b> Founded in Shoolini Infotech, we have quickly emerged as a leader in the software industry. Our team comprises passionate and skilled professionals dedicated to pushing the boundaries of what's possible. We believe
+     in the power of innovation, collaboration, and customer-centricity.</li>
+
+<li><b>What Sets Us Apart: Innovative Solutions:</b> We specialize in developing innovative software solutions that address the unique challenges of our clients. Our products
+     are designed to be not just tools but strategic assets that drive success.</li>
+
+<li><b>Expertise:</b> Our team consists of experts with diverse skills and experience in software development, ensuring that 
+    we can tackle a wide range of projects and deliver exceptional results.</li>
+
+<li><b>Customer-Centric Approach:</b> Customer satisfaction is at the heart of everything we do. We work closely with our clients, 
+    understanding their needs and goals, to tailor solutions that align perfectly with their objectives.</li>
+
+<li><b>Quality Assurance:</b> We are committed to delivering software of the highest quality. Our rigorous quality assurance processes
+     guarantee that our products are reliable, secure, and perform seamlessly.</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Contact -->
+
+<<section class="contact">
+
+<h1 class="title">Contact Us</h1>
+
+<div class="contact-container">
+
+<!-- Contact Info -->
+
+<div class="contact-info">
+
+<div class="info-box">
+<h3>📍 Address</h3>
+
+<p>Vedika Function Hall,Beside Steel Club Sector-1
+Ukkunagaram,<br>Visakhapatnam,530032.</p>
+</div>
+
+<div class="info-box">
+<h3>📞 Phone</h3>
+<p>+91-7382664456</p>
+</div>
+
+<div class="info-box">
+<h3>✉ Email</h3>
+<p>info@shooliniinfotech.com</p>
+</div>
+
+</div>
+
+<!-- Contact Form -->
+
+<div class="contact-form">
+
+<form>
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="text" placeholder="Subject">
+
+<textarea placeholder="Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© Copyright ShooliniInfotech. All Rights Reserved</p>
+
+</footer>
+
+<script>
+
+function toggleMenu(){
+
+document.getElementById("menu").classList.toggle("show");
+
+}
+
+</script>
+
+</body>
+</html>
